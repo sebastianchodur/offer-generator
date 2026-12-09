@@ -8,7 +8,11 @@ A salesperson reviews every draft in a web app, can change anything, and approve
 
 ![Approval screen](docs/app.png)
 
-Example output: [`docs/example_offer.pdf`](docs/example_offer.pdf).
+The approved offer as PDF (request R4: a welded construction with powder coating and a material certificate, for a customer from the lead research):
+
+![Example offer PDF](docs/example_offer.png)
+
+PDF file: [`docs/example_offer.pdf`](docs/example_offer.pdf).
 
 ## How it works
 
