@@ -1,0 +1,20 @@
+[
+  {"id": "R1", "client": "H07",
+   "text": "Dobrý deň, na novú výrobnú halu v Linzi potrebujeme 60 rámov pod vzduchotechnické jednotky, dĺžka cca 2,5 m, a 1 200 konzol pod VZT potrubie. Stačí štandardný termín. Ďakujem, Fabian",
+   "expected": {"items": {"RAM-02": 60, "KON-03": 1200, "DOP-CZAT": 1}, "express": false}},
+  {"id": "R2", "client": "H22",
+   "text": "Dobrý deň, súrne potrebujeme do 2 týždňov 300 nerezových držiakov na potrubie do chemickej prevádzky nášho zákazníka a 20 montážnych rámov 40x40 dĺžky 1,2 m pod rozvádzače. Dodať do Žiliny.",
+   "expected": {"items": {"NER-02": 300, "RAM-01": 20, "DOP-SK": 1}, "express": true}},
+  {"id": "R3", "client": "H01",
+   "text": "Zdravím, na fasádu administratívnej budovy v Brne hľadáme nastaviteľné fasádne konzoly, 2 500 ks. Dodať prosím v dvoch dodávkach po polovici, prvú o 3 týždne.",
+   "expected": {"items": {"KON-02": 2500, "DOP-CZAT": 2}, "express": false}},
+  {"id": "R4", "client": "H09",
+   "text": "Dobrý deň, potrebujeme vyrobiť oceľový prístrešok podľa nášho výkresu, hmotnosť podľa výkazu približne 800 kg. Povrch prášková farba RAL 7016, natieraná plocha asi 40 m2. Prosíme aj atest materiálu.",
+   "expected": {"items": {"ZAK-01": 800, "SLU-PRA": 40, "SLU-ATE": 1, "DOP-CZAT": 1}, "express": false}},
+  {"id": "R5", "client": "H15",
+   "text": "Ahoj, potrebovali by sme len 50 kusov tých obyčajných L konzol 40x40 na káblové žľaby. Dovoz k nám do Žiliny.",
+   "expected": {"items": {"KON-01": 50, "DOP-SK": 1}, "express": false}},
+  {"id": "R6", "client": "H11",
+   "text": "Dobrý deň, pre montáž VZT v hale v Brne potrebujeme 100 konzol pod potrubie a k tomu 200 metrov hliníkových profilov 40x40. Viete dodať oboje?",
+   "expected": {"items": {"KON-03": 100, "DOP-CZAT": 1}, "express": false, "must_ask": "hliník"}}
+]

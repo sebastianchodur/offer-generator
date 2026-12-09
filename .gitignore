@@ -1,0 +1,6 @@
+__pycache__/
+*.py[oc]
+.venv
+.env
+.DS_Store
+*.zip

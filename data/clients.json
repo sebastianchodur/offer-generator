@@ -1,0 +1,92 @@
+[
+  {
+    "id": "H07",
+    "name": "Fabian Montáže s. r. o.",
+    "country": "Rakúsko",
+    "industry": "technické zariadenia budov",
+    "employees": 145,
+    "priority": "vysoká",
+    "evidence": [
+      "Sídlo máme v meste Linz (Rakúsko).",
+      "Pôsobíme v oblasti technické zariadenia budov a montujeme vzduchotechniku a kúrenie v priemyselných halách.",
+      "Tím má dnes 145 stálych zamestnancov.",
+      "Konzoly a rámy sme kedysi zvárali vo vlastnej dielni. Tú sme v roku 2021 zatvorili a odvtedy všetky oceľové diely nakupujeme od externých dodávateľov.",
+      "o zrušení spoločnosti sa neuvažuje, minulý rok sme rástli o 12 %.",
+      "v lete spúšťame druhú výrobnú halu a rozširujeme okruh dodávateľov."
+    ]
+  },
+  {
+    "id": "H22",
+    "name": "Mihálik Stavby s. r. o.",
+    "country": "Slovensko",
+    "industry": "technické zariadenia budov",
+    "employees": 153,
+    "priority": "vysoká",
+    "evidence": [
+      "Sídlo máme v meste Žilina (Slovensko).",
+      "Pôsobíme v oblasti technické zariadenia budov a montujeme vzduchotechniku a kúrenie v priemyselných halách.",
+      "Tím má dnes 153 stálych zamestnancov.",
+      "Tú sme v roku 2021 zatvorili a odvtedy všetky oceľové diely nakupujeme od externých dodávateľov.",
+      "o zrušení spoločnosti sa neuvažuje, minulý rok sme rástli o 12 %.",
+      "v lete spúšťame druhú výrobnú halu a rozširujeme okruh dodávateľov."
+    ]
+  },
+  {
+    "id": "H01",
+    "name": "Ryška Stavby s. r. o.",
+    "country": "Česko",
+    "industry": "stavebníctvo a montáže",
+    "employees": 25,
+    "priority": "bežná",
+    "evidence": [
+      "Sídlo máme v meste Brno (Česko).",
+      "Pôsobíme v oblasti stavebníctvo a montáže a realizujeme montáže oceľových konštrukcií a fasád.",
+      "V kancelárii pracuje 10 ľudí, na stavbách a v montážnych tímoch ďalších 15.",
+      "Tú sme v roku 2021 zatvorili a odvtedy všetky oceľové diely nakupujeme od externých dodávateľov."
+    ]
+  },
+  {
+    "id": "H09",
+    "name": "Hric Systems s. r. o.",
+    "country": "Rakúsko",
+    "industry": "stavebníctvo a montáže",
+    "employees": 21,
+    "priority": "bežná",
+    "evidence": [
+      "Sídlo máme v meste Linz (Rakúsko)",
+      "Pôsobíme v oblasti stavebníctvo a montáže a realizujeme montáže oceľových konštrukcií a fasád.",
+      "V kancelárii pracuje 8 ľudí, na stavbách a v montážnych tímoch ďalších 13.",
+      "Na zákazky spotrebujeme veľa oceľových a nerezových dielov, konzol a zváraných rámov.",
+      "výstavbu novej haly, plánovanú na tento rok, sme pre ceny energií odložili na neurčito."
+    ]
+  },
+  {
+    "id": "H15",
+    "name": "Poliak Technik s. r. o.",
+    "country": "Slovensko",
+    "industry": "stavebníctvo a montáže",
+    "employees": 39,
+    "priority": "bežná",
+    "evidence": [
+      "Sídlo máme v meste Žilina (Slovensko), obchodnú kanceláriu aj v Győri (Maďarsko).",
+      "Pôsobíme v oblasti stavebníctvo a montáže a realizujeme montáže oceľových konštrukcií a fasád.",
+      "V kancelárii pracuje 10 ľudí, na stavbách a v montážnych tímoch ďalších 29.",
+      "Na zákazky spotrebujeme veľa oceľových a nerezových dielov, konzol a zváraných rámov."
+    ]
+  },
+  {
+    "id": "H11",
+    "name": "Beňo Stavby s. r. o.",
+    "country": "Česko",
+    "industry": "technické zariadenia budov",
+    "employees": 225,
+    "priority": "bežná",
+    "evidence": [
+      "Sídlo máme v meste Brno (Česko), obchodnú kanceláriu aj v Győri (Maďarsko).",
+      "Pôsobíme v oblasti technické zariadenia budov a montujeme vzduchotechniku a kúrenie v priemyselných halách.",
+      "Tím má dnes 225 stálych zamestnancov.",
+      "Na zákazky spotrebujeme veľa oceľových a nerezových dielov, konzol a zváraných rámov.",
+      "Exkluzívna zmluva s Oceľ Partner a. s. skončila minulý rok. Odvtedy máme dvoch stálych dodávateľov, ktorých sme vybrali v tendri, a sme s nimi spokojní."
+    ]
+  }
+]

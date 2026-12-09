@@ -1,0 +1,19 @@
+code;name;unit;price_eur;group
+KON-01;Oceľová konzola L 40×40×4 mm, galvanicky zinkovaná;ks;2.80;serial
+KON-02;Fasádna konzola nastaviteľná 80–160 mm, žiarovo zinkovaná;ks;6.90;serial
+KON-03;Konzola pre vzduchotechniku s gumovou podložkou, žiarovo zinkovaná;ks;9.40;serial
+NER-01;Nerezový držiak A2 (1.4301), ohýbaný, pre vnútorné prostredie;ks;7.20;serial
+NER-02;Nerezový držiak A4 (1.4404), pre vonkajšie a chemické prostredie;ks;11.50;serial
+RAM-01;Montážny rám z jokla 40×40, zváraný, dĺžka do 1,5 m;ks;48.00;welded
+RAM-02;Montážny rám pod VZT jednotku, dĺžka do 3 m, s kotviacimi pätkami;ks;185.00;welded
+POD-01;Zváraný podstavec pod stroj, nosnosť do 500 kg;ks;260.00;welded
+ZAK-01;Zváraná oceľová konštrukcia podľa výkresu zákazníka;kg;4.20;welded
+HRI-01;Sústružený hriadeľ do Ø 60 mm, dĺžka do 1 m;ks;38.00;welded
+SLU-LAS;Pálenie laserom, plech do 10 mm;m rezu;1.10;service
+SLU-OHY;Ohýbanie na ohraňovacom lise;ohyb;0.45;service
+SLU-ZIN;Žiarové zinkovanie dielov, ktoré nie sú zinkované v základe;kg;0.95;service
+SLU-PRA;Prášková farba podľa RAL;m²;7.50;service
+SLU-DOK;Výrobná dokumentácia a výkresy;hod;42.00;service
+SLU-ATE;Atest materiálu 3.1 podľa EN 10204;zákazka;35.00;service
+DOP-SK;Doprava na Slovensku, jedna dodávka do 1,5 t;dodávka;120.00;transport
+DOP-CZAT;Doprava do Česka alebo Rakúska, jedna dodávka do 1,5 t;dodávka;210.00;transport
