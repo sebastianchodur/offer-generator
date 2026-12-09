@@ -63,9 +63,10 @@ Pravidlá:
 - Povrchovú úpravu pridaj len vtedy, keď ju zákazník žiada a diel ju nemá v základnej cene (pozri katalóg).
 - Nepíš žiadne ceny ani sumy, cenu vypočíta systém z cenníka.
 - Úvod napíš pre konkrétneho zákazníka: využi, čo o ňom vieme (odvetvie, plány, novinky), ale nič si nevymýšľaj.
-  O našej firme píš len to, čo je v katalógu.
+  O našej firme píš len to, čo je v katalógu. Nepíš, čo je pre zákazníka „kľúčové“ ani čo „vieme“ o jeho potrebách.
 - questions sú len otázky na zákazníka (čo doplniť, čo potvrdiť) alebo veta, že niečo neponúkame.
-  Podmienky a lehoty patria do technical_notes.
+- Dodaciu lehotu, expres, dopravu a platobné podmienky nepíš ani do poznámok, ani do otázok: systém ich doplní
+  podľa termínu, ktorý zákazník chce. Do technical_notes patria len odporúčania k materiálu, povrchu a vyhotoveniu.
 - Píš po slovensky, vykaj, vecne, bez superlatívov."""
 
 

@@ -20,10 +20,10 @@
     "total_eur": 27091.98,
     "retried": false,
     "questions": [
-      "Prosím, potvrďte, do koľkých týždňov od objednávky potrebujete tovar, aby sme mohli termín uviesť v ponuke.",
-      "Prosím, uveďte hmotnosť vzduchotechnických jednotiek, aby sme overili nosnosť rámov (limit 800 kg).",
-      "Prosím, potvrďte, či ku konzolám KON-03 potrebujete aj kotvy, lebo v podklade nie sú uvedené a v ponuke ich zatiaľ nemáme.",
-      "Prosím, potvrďte, či je potrebné dodať atesty alebo výrobnú dokumentáciu."
+      "Prosím, potvrďte hmotnosť najťažšej vzduchotechnickej jednotky, ktorú bude rám niesť, aby sme overili dimenzovanie RAM-02.",
+      "Potvrďte prosím, že požadujete 60 rámov dĺžky 2,5 m a 1 200 konzol KON-03 v jednej dodávke.",
+      "Ak potrebujete atest materiálu 3.1 podľa EN 10204, je dostupný ako samostatná služba v cenníku; dajte nám vedieť.",
+      "Oceľové konštrukcie väčších rozmerov alebo iných nosností ponúkame len ako zváranú konštrukciu na zákazku podľa výkresu; takúto položku v tejto ponuke nemáme."
     ]
   },
   {
@@ -47,9 +47,10 @@
     "total_eur": 6385.55,
     "retried": false,
     "questions": [
-      "Potvrďte, že požadovaný termín 2 týždne platí pre celú objednávku vrátane rámov, a či akceptujete expresný príplatok 15 %, keďže expresné dodanie závisí od kapacity.",
-      "Potrebujete k držiakom atest materiálu 3.1 podľa EN 10204? Túto službu ponúkame, ale nie je súčasťou dopytu.",
-      "Potvrďte, že rámy RAM-01 s dĺžkou 1,2 m a zváraným prevedením postačujú pre rozvádzače; pri väčšej nosnosti odporúčame RAM-02."
+      "Prosím, potvrďte rozmery a tvar nerezových držiakov, prípadne pošlite výkres.",
+      "Prosím, upresnite chemické látky a koncentrácie v prevádzke, aby sme overili vhodnosť materiálu A4.",
+      "Potrebujete rámy len zvárané z jokla, alebo aj povrchovú úpravu (žiarové zinkovanie)? Povrchovú úpravu v základnej cene rámu RAM-01 nemáme.",
+      "Potvrďte, prosím, že ide o jednu dodávku do Žiliny."
     ]
   },
   {
@@ -71,9 +72,9 @@
     "total_eur": 19612.35,
     "retried": false,
     "questions": [
-      "Potvrďte prosím, že kotvy a termoizolačné podložky zabezpečíte vlastne, keďže ich v dodávke nemáme.",
-      "Potvrďte prosím dodaciu adresu v Brne a kontaktnú osobu na stavbu.",
-      "Potvrďte prosím, že termín 3 týždne platí pre prvú dodávku a druhá dodávka bude dohodnutá na ďalší termín."
+      "Potvrďte, prosím, že sa dodávajú len konzoly KON-02 bez kotiev a termoizolačných podložiek, ktoré si zabezpečíte sami.",
+      "Potvrďte, prosím, rozsah vyloženia požadovaný na fasáde (80 až 160 mm), aby ste dostali správny variant.",
+      "Ponúkame len konzoly podľa nášho cenníka; kotvy a termoizolačné podložky v ponuke nie sú."
     ]
   },
   {
@@ -99,11 +100,10 @@
     "total_eur": 4803.15,
     "retried": false,
     "questions": [
-      "Prosíme o zaslanie výkresu prístrešku a výkazu materiálu, aby sme potvrdili hmotnosť 800 kg.",
-      "Prosíme o potvrdenie, že prístrešok je nosná konštrukcia, aby sme mohli potvrdiť triedu EXC2.",
-      "Prosíme o potvrdenie natieranej plochy 40 m2 a presného odtieňa RAL 7016.",
-      "Statický výpočet nerobíme; ak ho potrebujete, zabezpečte ho sami.",
-      "Dopravu do Rakúska doplní systém podľa jednej dodávky."
+      "Potvrďte prosím, že hmotnosť konštrukcie podľa výkazu je cca 800 kg a že výkres je k dispozícii v plnom rozsahu.",
+      "Potvrďte prosím presnú natieranú plochu (cca 40 m2) podľa výkresu.",
+      "Ponúkame zváranú konštrukciu podľa výkresu zákazníka; statický výpočet nerobíme. Ak ho potrebujete, zabezpečte ho prosím mimo našej ponuky.",
+      "Ponúkame len výrobu, nie statický výpočet ani montáž na mieste; prosím potvrďte, či montáž zabezpečujete vlastnými tímami."
     ]
   },
   {
@@ -125,9 +125,8 @@
     "total_eur": 369.0,
     "retried": false,
     "questions": [
-      "Potvrďte, že konzoly budú použité vo vnútornom prostredí, aby sme ponúkli správnu povrchovú úpravu.",
-      "Do kedy potrebujete tovar? Termín dodania zatiaľ nie je uvedený.",
-      "Dodávame jednu dodávku na adresu v Žiline; potvrďte, prosím, adresu dodania."
+      "Potvrďte prosím, že konzoly budú použité vo vnútornom prostredí.",
+      "Určte prosím požadovaný termín dodania, aby sme vedeli zvoliť vhodnú variantu."
     ]
   },
   {
@@ -149,9 +148,9 @@
     "total_eur": 1414.5,
     "retried": false,
     "questions": [
-      "Hliníkové profily 40x40 v rozsahu 200 m nie sú v našom cenníku, preto ich do ponuky nezahŕňame.",
-      "Prosím, potvrďte, či konzoly KON-03 zodpovedajú požadovanej nosnosti a kotveniu v hale.",
-      "Do kedy od objednávky potrebujete tovar, prípadne či je termín pre montáž pevný?"
+      "Hliníkové profily 40x40 nie sú v našom cenníku, preto ich do ponuky nemôžeme zaradiť. Ponúkame oceľové konštrukcie zhotovené podľa výkresu zákazníka (ZAK-01), ak vyhovujú vašim požiadavkám.",
+      "Prosím, potvrďte, či konzoly pod potrubie majú byť KON-03, alebo potrebujete iný typ.",
+      "Prosím, uveďte, do kedy od objednávky tovar potrebujete."
     ]
   }
 ]

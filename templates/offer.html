@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<title>Cenová ponuka {{ number }}</title>
+<style>
+  @page { size: A4; margin: 18mm 18mm 20mm 18mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 10pt; line-height: 1.45;
+         color: #1a1a1a; margin: 0; }
+  .head { display: flex; justify-content: space-between; align-items: flex-start;
+          border-bottom: 2px solid #1d4e89; padding-bottom: 10px; margin-bottom: 18px; }
+  .seller { font-size: 9pt; color: #444; text-align: right; }
+  .seller strong { color: #1a1a1a; font-size: 10pt; }
+  h1 { font-size: 18pt; font-weight: 700; margin: 0; color: #1d4e89; }
+  h2 { font-size: 11pt; font-weight: 700; margin: 18px 0 6px; }
+  .meta { display: flex; gap: 40px; margin-bottom: 16px; }
+  .meta div { font-size: 9pt; color: #444; }
+  .meta b { display: block; color: #1a1a1a; font-size: 10pt; }
+  table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+  th { text-align: left; font-size: 8.5pt; font-weight: 700; color: #444; border-bottom: 1px solid #1a1a1a;
+       padding: 5px 6px; }
+  td { padding: 6px; border-bottom: 1px solid #ddd; vertical-align: top; }
+  .num { text-align: right; white-space: nowrap; }
+  .code { white-space: nowrap; color: #444; font-size: 9pt; }
+  .totals { width: 260px; margin: 10px 0 0 auto; }
+  .totals td { border: none; padding: 3px 6px; }
+  .totals tr.grand td { border-top: 1px solid #1a1a1a; font-weight: 700; font-size: 11pt; padding-top: 6px; }
+  .terms td { border: none; padding: 2px 12px 2px 0; }
+  .terms td:first-child { color: #444; width: 130px; }
+  ul { margin: 4px 0; padding-left: 18px; }
+  li { margin-bottom: 3px; }
+  .sign { margin-top: 26px; }
+  .foot { margin-top: 30px; padding-top: 8px; border-top: 1px solid #ddd; font-size: 8pt; color: #666; }
+</style>
+</head>
+<body>
+  <div class="head">
+    <h1>Cenová ponuka {{ number }}</h1>
+    <div class="seller">
+      <strong>Modelová výroba s. r. o.</strong><br>
+      Žilina, Slovensko<br>
+      ISO 9001, EN 1090-2 EXC2
+    </div>
+  </div>
+
+  <div class="meta">
+    <div><b>{{ customer.name }}</b>{{ customer.country }}</div>
+    <div><b>{{ today }}</b>dátum vystavenia</div>
+    <div><b>{{ valid_until }}</b>platnosť ponuky</div>
+  </div>
+
+  <p>{{ draft.introduction }}</p>
+
+  <table>
+    <thead><tr><th>Kód</th><th>Položka</th><th class="num">Množstvo</th><th class="num">Jedn. cena</th>
+      <th class="num">Zľava</th><th class="num">Spolu</th></tr></thead>
+    <tbody>
+    {% for l in priced.lines %}
+      <tr><td class="code">{{ l.code }}</td><td>{{ l.name }}</td><td class="num">{{ qty(l.quantity) }} {{ l.unit }}</td>
+        <td class="num">{{ eur(l.unit_price) }}</td>
+        <td class="num">{% if l.discount_pct == 100 %}zdarma{% elif l.discount_pct %}{{ l.discount_pct }} %{% endif %}</td>
+        <td class="num">{{ eur(l.total) }}</td></tr>
+    {% endfor %}
+    {% if priced.express_fee %}
+      <tr><td></td><td>Príplatok za expresné dodanie 15 %</td><td></td><td></td><td></td>
+        <td class="num">{{ eur(priced.express_fee) }}</td></tr>
+    {% endif %}
+    {% if priced.handling_fee %}
+      <tr><td></td><td>Manipulačný poplatok, objednávka pod 300 €</td><td></td><td></td><td></td>
+        <td class="num">{{ eur(priced.handling_fee) }}</td></tr>
+    {% endif %}
+    </tbody>
+  </table>
+
+  <table class="totals">
+    <tr><td>Spolu bez DPH</td><td class="num">{{ eur(priced.subtotal) }}</td></tr>
+    <tr><td>DPH 23 %</td><td class="num">{{ eur(priced.vat) }}</td></tr>
+    <tr class="grand"><td>Spolu s DPH</td><td class="num">{{ eur(priced.total) }}</td></tr>
+  </table>
+
+  <h2>Podmienky</h2>
+  <table class="terms">
+    <tr><td>Dodacia lehota</td><td>{{ lead_time }}</td></tr>
+    <tr><td>Platba</td><td>splatnosť 30 dní, pri prvej objednávke záloha 30 %</td></tr>
+    <tr><td>Záruka</td><td>24 mesiacov na zvary a rozmery</td></tr>
+    <tr><td>Ceny</td><td>v eurách, platia 30 dní od vystavenia</td></tr>
+  </table>
+
+  {% if draft.technical_notes or priced.notes %}
+  <h2>Poznámky k riešeniu</h2>
+  <ul>{% for n in draft.technical_notes + priced.notes %}<li>{{ n }}</li>{% endfor %}</ul>
+  {% endif %}
+
+  {% if draft.questions %}
+  <h2>Prosíme o doplnenie</h2>
+  <ul>{% for q in draft.questions %}<li>{{ q }}</li>{% endfor %}</ul>
+  {% endif %}
+
+  <div class="sign">S pozdravom<br>{{ approved_by }}<br>Modelová výroba s. r. o.</div>
+
+  <div class="foot">Modelová výroba s. r. o. je fiktívna firma vytvorená pre ukážkový projekt. Ponuka nie je záväzná.</div>
+</body>
+</html>
