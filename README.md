@@ -6,9 +6,9 @@ The language model reads the request, the catalog and what is known about the cu
 
 A salesperson reviews every draft in a web app, can change anything, and approves it. Only then are the PDF and the e-mail draft created. Nothing is sent automatically.
 
-[![Screen recording: from a customer's request to an approved offer](docs/demo.gif)](docs/demo.mp4)
+![Screen recording: from a customer's request to an approved offer](docs/demo.gif)
 
-A recording of the real app, 73 seconds, no sound. The app is in Slovak, the captions are in English. Sharper version: [`docs/demo.mp4`](docs/demo.mp4). Still image: [`docs/app.png`](docs/app.png).
+A recording of the real app, 73 seconds, no sound. The app is in Slovak, the captions are in English. Click it for full size, or [download the sharper MP4](https://github.com/sebastianchodur/offer-generator/raw/main/docs/demo.mp4) (2.5 MB). Still image: [`docs/app.png`](docs/app.png).
 
 The approved offer as PDF (request R9: the customer wants machine stands within a week, including assembly and a structural calculation, which the company does not do):
 
