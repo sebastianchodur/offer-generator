@@ -70,7 +70,7 @@ The cover e-mail used to be written by a second model call. The checks passed, b
 - The text check knows amounts, a list of phrases and common missing accents. It does not find every grammar mistake, an unnecessary question or a technical claim that goes beyond the catalog. That is why the salesperson reads the text before approving.
 - Only custom constructions are sold by weight, so the 1.5 t limit per delivery is not checked for other products.
 
-[`tests/`](tests) has 48 tests that do not call the model: pricing, transport, express and text rules, the correction round, the import, the PDF template, the e-mail and the approval screen from request to log.
+[`tests/`](tests) has 50 tests that do not call the model: pricing, transport, express and text rules, the correction round, the import, the PDF template, the e-mail and the approval screen from request to log.
 
 ## Data
 
@@ -85,7 +85,7 @@ uv run playwright install chromium   # once, for PDF output
 uv run streamlit run app.py   # approval screen
 uv run offer.py R2            # one offer as Markdown, written to offers/R2.md
 uv run evaluate.py            # all twelve requests with checks
-uv run pytest                 # 48 tests, no API key needed
+uv run pytest                 # 50 tests, no API key needed
 uv run import_leads.py        # refresh customers from lead-research-agents
 uv run rag.py "nerez do chemickej prevádzky"   # what retrieval finds
 ```
@@ -105,7 +105,7 @@ evaluate.py             12 test requests with expected items
 catalog/, prices.csv    catalog, terms and price list
 data/                   customers and test requests
 offers/, results/       offers and checks from the last evaluation
-tests/                  48 tests without API calls
+tests/                  50 tests without API calls
 ```
 
 ## Stack

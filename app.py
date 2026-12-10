@@ -5,7 +5,7 @@ Approval screen for the salesperson (Streamlit).
   2. Claude drafts the offer; the salesperson can change items, quantities,
      delivery, express and every text. Prices are recalculated in code on
      every change.
-  3. Claude drafts the e-mail; the salesperson edits it, enters their name and
+  3. The e-mail is built from the offer; the salesperson edits it, enters their name and
      approves. Only then are the PDF and the e-mail draft (.eml with the PDF
      attached) created. Nothing is sent.
 

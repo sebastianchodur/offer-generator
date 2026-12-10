@@ -20,9 +20,7 @@
     "total_eur": 27091.98,
     "corrected": [],
     "text_problems": [],
-    "questions": [
-      "Aká je hmotnosť jednej vzduchotechnickej jednotky, ktorú budú rámy niesť? RAM-02 je dimenzovaný do 800 kg."
-    ],
+    "questions": [],
     "not_offered": []
   },
   {
@@ -66,7 +64,9 @@
       "DOP-CZAT": 2
     },
     "total_eur": 19612.35,
-    "corrected": [],
+    "corrected": [
+      "podmienky nepatria do textu: „týždne“"
+    ],
     "text_problems": [],
     "questions": [],
     "not_offered": []
@@ -140,7 +140,7 @@
     "text_problems": [],
     "questions": [],
     "not_offered": [
-      "Hliníkové profily 40x40 nemáme v ponuke."
+      "Hliníkové profily 40×40 neponúkame, v cenníku nemáme hliníkové profily."
     ]
   },
   {
@@ -200,10 +200,12 @@
     "total_eur": 1729.38,
     "corrected": [],
     "text_problems": [],
-    "questions": [],
+    "questions": [
+      "Aké sú rozmery stroja a rozostupy upevňovacích bodov, aby sme vedeli podstavce správne rozmiestniť?"
+    ],
     "not_offered": [
-      "Statický výpočet nerobíme.",
-      "Montáž podstavcov v hale zákazníka nerobíme."
+      "Montáž podstavcov u vás v hale neponúkame.",
+      "Statický výpočet nerobíme."
     ]
   },
   {
@@ -272,7 +274,7 @@
     "corrected": [],
     "text_problems": [],
     "questions": [
-      "Potvrdíte prosím, či 9 kg na rám je hmotnosť pred zinkovaním, alebo po ňom?"
+      "Môžete upresniť presnú hmotnosť jedného rámu? Zinkovanie účtujeme podľa kilogramov a v dopyte je uvedené len asi 9 kg."
     ],
     "not_offered": []
   }

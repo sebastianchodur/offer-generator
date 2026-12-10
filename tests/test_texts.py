@@ -6,7 +6,8 @@ from texts import count, text_problems, tidy
 
 
 @pytest.mark.parametrize("text", ["Cena je 120 €.", "Spolu 1 200,50 EUR", "Tešíme sa na spoluprácu.", "Dobrý deň, dakujeme za dopyt.",
-                                  "Kvalita je kľúčová.", "Vieme, že rastiete.", "Dopravu zabezpečíme.", "Dodacia lehota je krátka."])
+                                  "Kvalita je kľúčová.", "Vieme, že rastiete.", "Dopravu zabezpečíme.", "Dodacia lehota je krátka.",
+                                  "Objednávku do týždňa posúdime.", "Dodáme podľa aktuálnej kapacity."])
 def test_problem_is_found(text):
     assert text_problems(text)
 

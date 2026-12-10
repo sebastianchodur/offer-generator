@@ -14,7 +14,7 @@ PHRASES = re.compile(r"teš\w+ sa na|neváhajte|kľúčov\w*|veríme, že|vieme,
 NO_ACCENTS = re.compile(r"\b(?:dakuj\w*|ďakujeme vam|prosim\w*|dobry|vas|vam|vasu|vasej|ponuku na mieru|potvrdte|uvedte|"
                         r"dalsi\w*|mozne|mozete|kedze|taktiez)\b", re.I)
 TERMS = re.compile(r"\bexpres\w*|dodac\w+ (?:lehot|termín|dob)\w*|termín\w* dodania|\bdoprav(?:a|u|y|e|ou|né)\b|splatnos\w*|"
-                   r"\bzáloh\w*|do koľk\w+ týždňov|do kedy", re.I)
+                   r"\bzáloh\w*|\btermín\w*|\btýžd(?:eň|ň\w+|ne)\b|podľa (?:\w+ )?kapacit\w*|do kedy", re.I)
 POLITE = re.compile(r"(?<=[^\s.!?:]\s)V(?=(?:ás|ám|ami|áš|aš[aeiou]\w*|ášho|ášmu)\b)")
 
 
