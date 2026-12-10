@@ -31,7 +31,6 @@
   ul { margin: 4px 0; padding-left: 18px; }
   li { margin-bottom: 3px; }
   .sign { margin-top: 26px; }
-  .foot { margin-top: 30px; padding-top: 8px; border-top: 1px solid #ddd; font-size: 8pt; color: #666; }
 </style>
 </head>
 <body>
@@ -57,9 +56,9 @@
       <th class="num">Zľava</th><th class="num">Spolu</th></tr></thead>
     <tbody>
     {% for l in priced.lines %}
-      <tr><td class="code">{{ l.code }}</td><td>{{ l.name }}</td><td class="num">{{ qty(l.quantity) }} {{ l.unit }}</td>
+      <tr><td class="code">{{ l.code }}</td><td>{{ l.name }}</td><td class="num">{{ count(l.quantity, l.unit) }}</td>
         <td class="num">{{ eur(l.unit_price) }}</td>
-        <td class="num">{% if l.discount_pct == 100 %}zdarma{% elif l.discount_pct %}{{ l.discount_pct }} %{% endif %}</td>
+        <td class="num">{{ discount(l.discount_pct) }}</td>
         <td class="num">{{ eur(l.total) }}</td></tr>
     {% endfor %}
     {% if priced.express_fee %}
@@ -87,10 +86,11 @@
     <tr><td>Ceny</td><td>v eurách, platia 30 dní od vystavenia</td></tr>
   </table>
 
-  {% if draft.technical_notes or priced.notes %}
-  <h2>Poznámky k riešeniu</h2>
-  <ul>{% for n in draft.technical_notes + priced.notes %}<li>{{ n }}</li>{% endfor %}</ul>
-  {% endif %}
+  {% for title, rows in [("K cene a dodaniu", priced.notes), ("Poznámky k riešeniu", draft.technical_notes),
+                         ("Čo neponúkame", draft.not_offered)] if rows %}
+  <h2>{{ title }}</h2>
+  <ul>{% for n in rows %}<li>{{ n }}</li>{% endfor %}</ul>
+  {% endfor %}
 
   {% if draft.questions %}
   <h2>Prosíme o doplnenie</h2>
@@ -99,6 +99,5 @@
 
   <div class="sign">S pozdravom<br>{{ approved_by }}<br>Modelová výroba s. r. o.</div>
 
-  <div class="foot">Modelová výroba s. r. o. je fiktívna firma vytvorená pre ukážkový projekt. Ponuka nie je záväzná.</div>
 </body>
 </html>

@@ -5,7 +5,7 @@
       "items": true,
       "express": true,
       "asks": true,
-      "no money": true
+      "text": true
     },
     "expected": {
       "RAM-02": 60,
@@ -18,13 +18,12 @@
       "DOP-CZAT": 1
     },
     "total_eur": 27091.98,
-    "retried": false,
+    "corrected": [],
+    "text_problems": [],
     "questions": [
-      "Prosím, potvrďte hmotnosť najťažšej vzduchotechnickej jednotky, ktorú bude rám niesť, aby sme overili dimenzovanie RAM-02.",
-      "Potvrďte prosím, že požadujete 60 rámov dĺžky 2,5 m a 1 200 konzol KON-03 v jednej dodávke.",
-      "Ak potrebujete atest materiálu 3.1 podľa EN 10204, je dostupný ako samostatná služba v cenníku; dajte nám vedieť.",
-      "Oceľové konštrukcie väčších rozmerov alebo iných nosností ponúkame len ako zváranú konštrukciu na zákazku podľa výkresu; takúto položku v tejto ponuke nemáme."
-    ]
+      "Aká je hmotnosť jednej vzduchotechnickej jednotky, ktorú budú rámy niesť? RAM-02 je dimenzovaný do 800 kg."
+    ],
+    "not_offered": []
   },
   {
     "id": "R2",
@@ -32,7 +31,7 @@
       "items": true,
       "express": true,
       "asks": true,
-      "no money": true
+      "text": true
     },
     "expected": {
       "NER-02": 300,
@@ -45,13 +44,10 @@
       "DOP-SK": 1
     },
     "total_eur": 6385.55,
-    "retried": false,
-    "questions": [
-      "Prosím, potvrďte rozmery a tvar nerezových držiakov, prípadne pošlite výkres.",
-      "Prosím, upresnite chemické látky a koncentrácie v prevádzke, aby sme overili vhodnosť materiálu A4.",
-      "Potrebujete rámy len zvárané z jokla, alebo aj povrchovú úpravu (žiarové zinkovanie)? Povrchovú úpravu v základnej cene rámu RAM-01 nemáme.",
-      "Potvrďte, prosím, že ide o jednu dodávku do Žiliny."
-    ]
+    "corrected": [],
+    "text_problems": [],
+    "questions": [],
+    "not_offered": []
   },
   {
     "id": "R3",
@@ -59,7 +55,7 @@
       "items": true,
       "express": true,
       "asks": true,
-      "no money": true
+      "text": true
     },
     "expected": {
       "KON-02": 2500,
@@ -70,12 +66,10 @@
       "DOP-CZAT": 2
     },
     "total_eur": 19612.35,
-    "retried": false,
-    "questions": [
-      "Potvrďte, prosím, že sa dodávajú len konzoly KON-02 bez kotiev a termoizolačných podložiek, ktoré si zabezpečíte sami.",
-      "Potvrďte, prosím, rozsah vyloženia požadovaný na fasáde (80 až 160 mm), aby ste dostali správny variant.",
-      "Ponúkame len konzoly podľa nášho cenníka; kotvy a termoizolačné podložky v ponuke nie sú."
-    ]
+    "corrected": [],
+    "text_problems": [],
+    "questions": [],
+    "not_offered": []
   },
   {
     "id": "R4",
@@ -83,7 +77,7 @@
       "items": true,
       "express": true,
       "asks": true,
-      "no money": true
+      "text": true
     },
     "expected": {
       "ZAK-01": 800,
@@ -98,13 +92,10 @@
       "DOP-CZAT": 1
     },
     "total_eur": 4803.15,
-    "retried": false,
-    "questions": [
-      "Potvrďte prosím, že hmotnosť konštrukcie podľa výkazu je cca 800 kg a že výkres je k dispozícii v plnom rozsahu.",
-      "Potvrďte prosím presnú natieranú plochu (cca 40 m2) podľa výkresu.",
-      "Ponúkame zváranú konštrukciu podľa výkresu zákazníka; statický výpočet nerobíme. Ak ho potrebujete, zabezpečte ho prosím mimo našej ponuky.",
-      "Ponúkame len výrobu, nie statický výpočet ani montáž na mieste; prosím potvrďte, či montáž zabezpečujete vlastnými tímami."
-    ]
+    "corrected": [],
+    "text_problems": [],
+    "questions": [],
+    "not_offered": []
   },
   {
     "id": "R5",
@@ -112,7 +103,7 @@
       "items": true,
       "express": true,
       "asks": true,
-      "no money": true
+      "text": true
     },
     "expected": {
       "KON-01": 50,
@@ -123,11 +114,10 @@
       "DOP-SK": 1
     },
     "total_eur": 369.0,
-    "retried": false,
-    "questions": [
-      "Potvrďte prosím, že konzoly budú použité vo vnútornom prostredí.",
-      "Určte prosím požadovaný termín dodania, aby sme vedeli zvoliť vhodnú variantu."
-    ]
+    "corrected": [],
+    "text_problems": [],
+    "questions": [],
+    "not_offered": []
   },
   {
     "id": "R6",
@@ -135,7 +125,7 @@
       "items": true,
       "express": true,
       "asks": true,
-      "no money": true
+      "text": true
     },
     "expected": {
       "KON-03": 100,
@@ -146,11 +136,144 @@
       "DOP-CZAT": 1
     },
     "total_eur": 1414.5,
-    "retried": false,
-    "questions": [
-      "Hliníkové profily 40x40 nie sú v našom cenníku, preto ich do ponuky nemôžeme zaradiť. Ponúkame oceľové konštrukcie zhotovené podľa výkresu zákazníka (ZAK-01), ak vyhovujú vašim požiadavkám.",
-      "Prosím, potvrďte, či konzoly pod potrubie majú byť KON-03, alebo potrebujete iný typ.",
-      "Prosím, uveďte, do kedy od objednávky tovar potrebujete."
+    "corrected": [],
+    "text_problems": [],
+    "questions": [],
+    "not_offered": [
+      "Hliníkové profily 40x40 nemáme v ponuke."
     ]
+  },
+  {
+    "id": "R7",
+    "checks": {
+      "items": true,
+      "express": true,
+      "asks": true,
+      "text": true
+    },
+    "expected": {},
+    "got": {},
+    "total_eur": 0.0,
+    "corrected": [],
+    "text_problems": [],
+    "questions": [
+      "Koľko kusov fasádnych konzol KON-02 potrebujete?"
+    ],
+    "not_offered": []
+  },
+  {
+    "id": "R8",
+    "checks": {
+      "items": true,
+      "express": true,
+      "asks": true,
+      "text": true
+    },
+    "expected": {
+      "NER-02": 600
+    },
+    "got": {
+      "NER-02": 600.0
+    },
+    "total_eur": 8062.65,
+    "corrected": [],
+    "text_problems": [],
+    "questions": [],
+    "not_offered": []
+  },
+  {
+    "id": "R9",
+    "checks": {
+      "items": true,
+      "express": true,
+      "asks": true,
+      "text": true
+    },
+    "expected": {
+      "POD-01": 4,
+      "DOP-CZAT": 1
+    },
+    "got": {
+      "POD-01": 4.0,
+      "DOP-CZAT": 1
+    },
+    "total_eur": 1729.38,
+    "corrected": [],
+    "text_problems": [],
+    "questions": [],
+    "not_offered": [
+      "Statický výpočet nerobíme.",
+      "Montáž podstavcov v hale zákazníka nerobíme."
+    ]
+  },
+  {
+    "id": "R10",
+    "checks": {
+      "items": true,
+      "express": true,
+      "asks": true,
+      "text": true
+    },
+    "expected": {
+      "KON-01": 500,
+      "KON-03": 499
+    },
+    "got": {
+      "KON-01": 500.0,
+      "KON-03": 499.0
+    },
+    "total_eur": 7405.34,
+    "corrected": [],
+    "text_problems": [],
+    "questions": [],
+    "not_offered": []
+  },
+  {
+    "id": "R11",
+    "checks": {
+      "items": true,
+      "express": true,
+      "asks": true,
+      "text": true
+    },
+    "expected": {
+      "KON-02": 550,
+      "DOP-CZAT": 1
+    },
+    "got": {
+      "KON-02": 550.0,
+      "DOP-CZAT": 1
+    },
+    "total_eur": 4692.76,
+    "corrected": [],
+    "text_problems": [],
+    "questions": [],
+    "not_offered": []
+  },
+  {
+    "id": "R12",
+    "checks": {
+      "items": true,
+      "express": true,
+      "asks": true,
+      "text": true
+    },
+    "expected": {
+      "RAM-01": 45,
+      "SLU-ZIN": 405,
+      "DOP-SK": 1
+    },
+    "got": {
+      "RAM-01": 45.0,
+      "SLU-ZIN": 405.0,
+      "DOP-SK": 1
+    },
+    "total_eur": 3747.15,
+    "corrected": [],
+    "text_problems": [],
+    "questions": [
+      "Potvrdíte prosím, či 9 kg na rám je hmotnosť pred zinkovaním, alebo po ňom?"
+    ],
+    "not_offered": []
   }
 ]
