@@ -72,6 +72,10 @@ The cover e-mail used to be written by a second model call. The checks passed, b
 
 [`tests/`](tests) has 48 tests that do not call the model: pricing, transport, express and text rules, the correction round, the import, the PDF template, the e-mail and the approval screen from request to log.
 
+## Data
+
+Everything is fictional: the company, the catalog, the prices and the customers. The customer profiles in [`data/clients.json`](data/clients.json) come from the results of the lead research project (name, country, industry, headcount, priority and quotes).
+
 ## Running it
 
 ```bash
@@ -86,10 +90,33 @@ uv run import_leads.py        # refresh customers from lead-research-agents
 uv run rag.py "nerez do chemickej prevádzky"   # what retrieval finds
 ```
 
-## Data
+## Project structure
 
-Everything is fictional: the company, the catalog, the prices and the customers. The customer profiles in [`data/clients.json`](data/clients.json) come from the results of the lead research project (name, country, industry, headcount, priority and quotes).
+```
+app.py                  approval screen (Streamlit)
+offer.py                draft from Claude, transport and express rules
+pricing.py              prices, discounts, fees, VAT
+texts.py                checks of the model's text
+documents.py            PDF and e-mail draft
+templates/offer.html    PDF template
+rag.py                  search in the catalog
+import_leads.py         customers from lead-research-agents
+evaluate.py             12 test requests with expected items
+catalog/, prices.csv    catalog, terms and price list
+data/                   customers and test requests
+offers/, results/       offers and checks from the last evaluation
+tests/                  48 tests without API calls
+```
 
 ## Stack
 
 Python 3.13, uv, Anthropic API (Claude Haiku 5.5, structured outputs), fastembed, NumPy, Pydantic, Streamlit, Jinja2, Playwright (HTML to PDF), pytest.
+
+## Related projects
+
+Part of a series of automation projects for a manufacturing company, all with fictional data or test websites:
+
+- [invoice-data-pipeline](https://github.com/sebastianchodur/invoice-data-pipeline): reads PDF invoices with an LLM, validates them and loads them into PostgreSQL with a dashboard
+- [policy-rag-assistant](https://github.com/sebastianchodur/policy-rag-assistant): answers questions about internal policies with citations (RAG)
+- [price-monitor-agent](https://github.com/sebastianchodur/price-monitor-agent): a browser agent that checks prices in online shops every day
+- [lead-research-agents](https://github.com/sebastianchodur/lead-research-agents): three agents that read company websites and pick suitable customers
